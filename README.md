@@ -134,7 +134,7 @@ This project demonstrates practical experience in:
 
 ## 👤 Author
 
-**Abdelrahman Adel Ashour Mohamed**
+**Abdelrahman Ashour **
 
 Data Analyst | Business Intelligence | Power BI | SQL | Python
 
