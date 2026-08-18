@@ -20,12 +20,9 @@ The dashboard was designed to answer key business questions such as:
 
 ## 📌 Key Performance Indicators
 
-The dashboard includes the following core KPIs:
-
 | KPI | Value |
 |---|---:|
 | Total Transactions | 18,325 |
-| Total Revenue | $120,161 |
 | Total Profit | $71,682 |
 | Total Returns | 496 |
 | Profit Margin | 59.94% |
@@ -59,7 +56,7 @@ The dashboard includes the following core KPIs:
 - Monthly and yearly performance analysis
 
 ### Performance Notes
-The dashboard also contains a dedicated notes section highlighting important business observations and changes in product/store performance.
+The dashboard contains a dedicated section highlighting important business observations and changes in product and store performance.
 
 ## 🔎 Key Insights
 
@@ -127,7 +124,13 @@ This project demonstrates practical experience in:
 
 ## 📷 Dashboard Preview
 
-The main dashboard provides a consolidated view of Maven Market's performance, combining KPI cards, product analysis, geographic visuals, revenue trends, and target tracking.
+### Main Dashboard
+
+![Maven Market Dashboard](Screenshots/Maven-Market-Dashboard.png)
+
+### Performance Notes
+
+![Performance Notes](Screenshots/Performance-Notes.png)
 
 ## 👤 Author
 
